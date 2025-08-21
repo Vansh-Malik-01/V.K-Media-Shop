@@ -1,0 +1,23 @@
+
+RewriteEngine On
+
+
+RewriteRule ^category/([0-9a-z-]+)$ product.php?category_name=$1
+
+RewriteRule ^product-details/([0-9a-z-]+)$ product_details.php?id=$1
+
+RewriteRule ^order-details/([0-9a-z-]+)$ order_details.php?p_id=$1
+
+RewriteRule ^my-order$ my_order.php
+
+RewriteRule ^login$ login.php
+
+RewriteRule ^signup$ signup.php
+
+RewriteRule ^signout$ signout.php
+
+RewriteRule ^about_us$ about_us.php
+
+RewriteRule ^policy$ policy.php
+
+RewriteRule ^search_name/([0-9a-zA-Z-]+)$ search.php?search_name=$1
