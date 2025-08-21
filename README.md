@@ -53,7 +53,7 @@ Follow these steps to set up the project on your local machine.
 
 4.  **Create the Database:** Open **phpMyAdmin** and create a new, empty database named `vk_media_shop`.
 
-5.  **Import the Database:** Import the `database.sql` file (you will need to provide this file) into the newly created `vk_media_shop` database.
+5.  **Import the Database:** Import the included `database.sql` file into the newly created `vk_media_shop` database.
 
 6.  **Verify Database Connection:**
     The project is configured to connect to the database with the following credentials:
