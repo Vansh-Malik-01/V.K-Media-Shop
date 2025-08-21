@@ -12,6 +12,13 @@ A live demo will be available soon.
 
 ![Project Screenshot](images/vk-media-shop.webp)
 
+## Demo Credentials
+
+To test the application's features from a user's perspective, you can log in with the following demo credentials:
+
+*   **Email:** `vansh.kumar90087@gmail.com`
+*   **Password:** `123`
+
 ## Features
 
 *   **User Authentication:** Secure user registration and login system.
