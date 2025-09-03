@@ -7,7 +7,7 @@
 
 				<li class="text-white" style="text-decoration:none ; list-style: none; font-weight: 100;">contact@vkmedia.com</li>
 
-				<li class="text-white" style="text-decoration:none ; list-style: none; font-weight: 100;">+91 9012384778</li>
+				<li class="text-white" style="text-decoration:none ; list-style: none; font-weight: 100;">+91 8777777777</li>
 
 				<li class="text-white" style="text-decoration:none ; list-style: none; font-weight: 100;">Bus Stand Baraut</li>
 			</ul>
