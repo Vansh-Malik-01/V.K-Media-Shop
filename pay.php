@@ -28,8 +28,8 @@ $p_mode = $_GET['p_mode'];
 
 use Razorpay\Api\Api;
 
-$api_key = 'rzp_test_8X1cIXVe4zahGD';
-$api_secret = 's2H6cPidkZobDao7g0YsIEEl';
+$api_key = 'Your api key';
+$api_secret = 'Your api secret';
 
 $api = new Api($api_key, $api_secret);
 

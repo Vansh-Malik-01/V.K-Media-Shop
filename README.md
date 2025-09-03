@@ -16,7 +16,8 @@ A live demo will be available soon.
 
 To test the application's features from a user's perspective, you can log in with the following demo credentials:
 
-*   **Email:** `vansh.kumar90087@gmail.com`
+*   **Email:** `vanshmalik.dev@gmail.com
+`
 *   **Password:** `123`
 
 ## Features
@@ -95,6 +96,8 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## Contact
 
-Vansh Malik – [vansh.kumar90087@gmail.com](mailto:vansh.kumar90087@gmail.com)
+Vansh Malik – [vanshmalik.dev@gmail.com
+](mailto:vanshmalik.dev@gmail.com
+)
 
 LinkedIn: [https://www.linkedin.com/in/vansh-malik-coder](https://www.linkedin.com/in/vansh-malik-coder)
