@@ -120,7 +120,8 @@
         <p class="text-light about_line_2 wow animate__animated animate__slideInRight">These Terms constitute the entire agreement between you and the Company regarding your use of the Services.</p>
 
          <h2 class="text-center mt-5 text-light offer wow animate__animated animate__slideInUp" id="contact">Contact Us</h2>
-        <p class="text-light about_line_2 wow animate__animated animate__slideInLeft">If you have any questions, please don't hesitate to contact us. You can reach us by email at <a href="mailto:rathorevk807@gmail.com" class="text-decoration-none text-light">rathorevk807@gmail.com</a>.</p>
+        <p class="text-light about_line_2 wow animate__animated animate__slideInLeft">If you have any questions, please don't hesitate to contact us. You can reach us by email at <a href="mailto:vanshmalik.dev@gmail.com
+" class="text-decoration-none text-light">vanshmalik.dev@gmail.com</a>.</p>
     </main>
 
     <footer class="bg-dark text-center py-3">
