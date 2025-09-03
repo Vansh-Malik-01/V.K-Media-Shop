@@ -8,7 +8,7 @@ V.K Media Shop is your one-stop online destination for a seamless shopping exper
 
 ## Live Demo / Screenshot
 
-A live demo will be available soon.
+**Live Demo:** [V.K Media Shop](https://vkmediashop.infinityfreeapp.com/)
 
 ![Project Screenshot](images/vk-media-shop.webp)
 
@@ -53,7 +53,7 @@ Follow these steps to set up the project on your local machine.
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your_username/your_repository.git
+    git clone https://github.com/Vansh-Malik-01/V.K-Media-Shop.git
     ```
 2.  **Move the project folder** into your server's root directory (e.g., `htdocs` for XAMPP, `www` for WAMP).
 
