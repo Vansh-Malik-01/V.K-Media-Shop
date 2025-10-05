@@ -53,7 +53,7 @@ Follow these steps to set up the project on your local machine.
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/Vansh-Malik-01/V.K-Media-Shop.git
+    git clone https://github.com/vanshmalik-dev/V.K-Media-Shop.git
     ```
 2.  **Move the project folder** into your server's root directory (e.g., `htdocs` for XAMPP, `www` for WAMP).
 
